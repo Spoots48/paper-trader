@@ -8382,6 +8382,11 @@ INSERT INTO "runs" VALUES('20261202T160913Z-crypto2','2026-12-02T16:09:13Z','202
 INSERT INTO "runs" VALUES('20261202T161413Z-crypto2','2026-12-02T16:14:13Z','2026-12-02T16:14:13Z','OK','github-actions','experiment finished; nothing to do',NULL);
 INSERT INTO "runs" VALUES('20261202T161913Z-crypto2','2026-12-02T16:19:13Z','2026-12-02T16:19:13Z','OK','github-actions','experiment finished; nothing to do',NULL);
 INSERT INTO "runs" VALUES('20261202T162413Z-crypto2','2026-12-02T16:24:13Z','2026-12-02T16:24:13Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261202T162536Z-crypto2','2026-12-02T16:25:36Z','2026-12-02T16:25:36Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261202T163036Z-crypto2','2026-12-02T16:30:36Z','2026-12-02T16:30:36Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261202T163536Z-crypto2','2026-12-02T16:35:36Z','2026-12-02T16:35:36Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261202T164036Z-crypto2','2026-12-02T16:40:36Z','2026-12-02T16:40:36Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261202T164536Z-crypto2','2026-12-02T16:45:36Z','2026-12-02T16:45:36Z','OK','github-actions','experiment finished; nothing to do',NULL);
 CREATE TABLE snapshots (
   session TEXT PRIMARY KEY, created_at TEXT NOT NULL, run_id TEXT, equity REAL NOT NULL,
   cash REAL NOT NULL, positions_value REAL NOT NULL, spy_bh_equity REAL, cash_bh_equity REAL,
@@ -8416,7 +8421,7 @@ INSERT INTO "snapshots" VALUES('2026-10-20','2026-10-21T05:17:48Z','20261021T051
 INSERT INTO "snapshots" VALUES('2026-10-21','2026-10-22T05:20:37Z','20261022T052032Z-crypto2',100.0,100.0,0.0,NULL,100.0,100.0,0.0,'0 open bets','{"peak": 100.0, "drawdown": 0.0}','{"marks": {}, "flags": {}}','{}');
 CREATE TABLE state (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at TEXT NOT NULL);
 INSERT INTO "state" VALUES('cash','100.0','2026-09-25T20:09:49Z');
-INSERT INTO "state" VALUES('strategy_integrity_ok','true','2026-12-02T16:24:13Z');
+INSERT INTO "state" VALUES('strategy_integrity_ok','true','2026-12-02T16:45:36Z');
 INSERT INTO "state" VALUES('risk','{"peak": 100.0, "drawdown": 0.0}','2026-10-22T21:13:00Z');
 INSERT INTO "state" VALUES('pm_day','{"date": "2026-10-22", "start_equity": 100.0, "peak": 100.0, "protected_floor": 97.0}','2026-10-22T21:13:00Z');
 INSERT INTO "state" VALUES('pm_positions','{}','2026-10-22T21:13:05Z');
