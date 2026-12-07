@@ -1548,6 +1548,10 @@ INSERT INTO "runs" VALUES('20261207T162455Z-primary','2026-12-07T16:24:55Z','202
 INSERT INTO "runs" VALUES('20261207T162955Z-primary','2026-12-07T16:29:55Z','2026-12-07T16:29:55Z','OK','github-actions','experiment finished; nothing to do',NULL);
 INSERT INTO "runs" VALUES('20261207T163455Z-primary','2026-12-07T16:34:55Z','2026-12-07T16:34:55Z','OK','github-actions','experiment finished; nothing to do',NULL);
 INSERT INTO "runs" VALUES('20261207T163955Z-primary','2026-12-07T16:39:55Z','2026-12-07T16:39:55Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261207T164119Z-primary','2026-12-07T16:41:19Z','2026-12-07T16:41:19Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261207T164619Z-primary','2026-12-07T16:46:19Z','2026-12-07T16:46:19Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261207T165119Z-primary','2026-12-07T16:51:19Z','2026-12-07T16:51:19Z','OK','github-actions','experiment finished; nothing to do',NULL);
+INSERT INTO "runs" VALUES('20261207T165619Z-primary','2026-12-07T16:56:19Z','2026-12-07T16:56:19Z','OK','github-actions','experiment finished; nothing to do',NULL);
 CREATE TABLE snapshots (
   session TEXT PRIMARY KEY, created_at TEXT NOT NULL, run_id TEXT, equity REAL NOT NULL,
   cash REAL NOT NULL, positions_value REAL NOT NULL, spy_bh_equity REAL, cash_bh_equity REAL,
@@ -1577,7 +1581,7 @@ INSERT INTO "snapshots" VALUES('2026-10-21','2026-10-21T21:16:17Z','20261021T211
 INSERT INTO "snapshots" VALUES('2026-10-22','2026-10-22T21:12:58Z','20261022T211258Z-primary',9.88121949734474753e+01,2.01464038940206036e+00,9.67975545840454145e+01,9.87882407565097651e+01,100.0,1.00729354554393054e+02,1.9032779366319974e-02,'ON','{"peak": 100.72935455439305, "pause_until": null, "halt_until": null, "drawdown": 0.019032779366319974}','{"marks": {"SPY": 763.9600219726562}, "flags": {}}','{"SPY": {"qty": 0.126705, "avg_cost": 773.3309310119628, "sleeve": "residual", "stop": null, "entry_session": "2026-09-23", "max_hold_until": null}}');
 CREATE TABLE state (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at TEXT NOT NULL);
 INSERT INTO "state" VALUES('cash','2.0146403894020604','2026-10-22T21:13:07Z');
-INSERT INTO "state" VALUES('strategy_integrity_ok','true','2026-12-07T16:39:55Z');
+INSERT INTO "state" VALUES('strategy_integrity_ok','true','2026-12-07T16:56:19Z');
 INSERT INTO "state" VALUES('last_regime','"ON"','2026-10-21T21:16:32Z');
 INSERT INTO "state" VALUES('benchmark','{"ticker": "SPY", "qty": 0.12931074652496097, "entry_price": 773.3309310119628, "entry_session": "2026-09-23", "div_cash": 0.0, "note": "SPY bought at the first session''s official open with the same cost model"}','2026-09-23T17:50:09Z');
 INSERT INTO "state" VALUES('open_done:2026-09-23','true','2026-09-23T17:50:09Z');
